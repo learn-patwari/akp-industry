@@ -25,7 +25,17 @@ Token-saving rule: read `knowledge-graph.json` first; reuse stored channel/brand
 7. **Publish metadata** (`metadata.md`): title (<=60 chars, keyword first), description (2 lines + links + timestamps), 3-5 tags, hashtags (#Shorts for Shorts), thumbnail, end screen/cards, visibility, schedule time.
 8. **Post-publish**: pin comment, reply first 10 comments, log views/CTR/retention at 24h and 7d into the graph.
 
+## Affiliate mode (Amazon, Flipkart, Myntra)
+Default niche: product showcase for commission. Extra steps:
+- **Setup once**: Amazon Associates India, Flipkart Affiliate, Myntra (typically via an affiliate network such as Cuelinks/EarnKaro/vCommission; verify current program). Store tag/IDs in the graph, never secrets.
+- **Product pick**: choose by price band, review count/rating, commission rate, seasonality (sales, festivals). Log in `products.csv`: platform, name, price, commission %, affiliate link, why.
+- **Content formats**: top-5 under Rs X, unboxing/review, haul/try-on (Myntra), comparison, "before you buy" tips.
+- **Script additions**: show product in use, 1 honest pro + 1 con, price shown, CTA "link in description/pinned comment".
+- **Disclosure (required)**: say "affiliate links, I may earn a commission" in video + description; use YouTube's paid-promotion toggle if applicable. Follow each program's terms (e.g. Amazon has rules on link use and qualifying-sale deadlines; check current terms). Do not make false price or claim statements.
+- **Metadata**: affiliate links in description (platform label per link) + pinned comment.
+- **Track**: clicks/orders per video back into the graph.
+
 ## QC gate
-Hook <=3s - captions on - audio clear - no copyrighted music - CTA present - metadata filled.
+Hook <=3s - captions on - audio clear - no copyrighted music - CTA present - metadata filled, disclosure present, links tested.
 
 Templates: `templates/script.md`, `templates/metadata.md`.

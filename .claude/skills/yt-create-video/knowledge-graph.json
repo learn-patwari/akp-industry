@@ -1,15 +1,111 @@
 {
   "nodes": [
-    {"id": "channel", "type": "Channel", "name": null, "niche": null, "audience": null, "tone": null},
-    {"id": "app", "type": "Tool", "name": "YouTube Create", "platform": "mobile"},
-    {"id": "workflow", "type": "Workflow", "skill": "yt-create-video"},
-    {"id": "videos", "type": "Collection", "items": []}
+    {
+      "id": "channel",
+      "type": "Channel",
+      "name": null,
+      "niche": "affiliate product showcase",
+      "audience": null,
+      "tone": null
+    },
+    {
+      "id": "app",
+      "type": "Tool",
+      "name": "YouTube Create",
+      "platform": "mobile"
+    },
+    {
+      "id": "workflow",
+      "type": "Workflow",
+      "skill": "yt-create-video"
+    },
+    {
+      "id": "videos",
+      "type": "Collection",
+      "items": []
+    },
+    {
+      "id": "amazon",
+      "type": "AffiliateProgram",
+      "name": "Amazon Associates India",
+      "tag": null
+    },
+    {
+      "id": "flipkart",
+      "type": "AffiliateProgram",
+      "name": "Flipkart Affiliate",
+      "id_": null
+    },
+    {
+      "id": "myntra",
+      "type": "AffiliateProgram",
+      "name": "Myntra (via network)",
+      "network": null
+    },
+    {
+      "id": "products",
+      "type": "Collection",
+      "items": []
+    }
   ],
   "edges": [
-    {"from": "channel", "rel": "produces", "to": "videos"},
-    {"from": "workflow", "rel": "uses", "to": "app"},
-    {"from": "workflow", "rel": "reads_defaults_from", "to": "channel"},
-    {"from": "videos", "rel": "feeds_learnings_to", "to": "workflow"}
+    {
+      "from": "channel",
+      "rel": "produces",
+      "to": "videos"
+    },
+    {
+      "from": "workflow",
+      "rel": "uses",
+      "to": "app"
+    },
+    {
+      "from": "workflow",
+      "rel": "reads_defaults_from",
+      "to": "channel"
+    },
+    {
+      "from": "videos",
+      "rel": "feeds_learnings_to",
+      "to": "workflow"
+    },
+    {
+      "from": "channel",
+      "rel": "earns_via",
+      "to": "amazon"
+    },
+    {
+      "from": "channel",
+      "rel": "earns_via",
+      "to": "flipkart"
+    },
+    {
+      "from": "channel",
+      "rel": "earns_via",
+      "to": "myntra"
+    },
+    {
+      "from": "videos",
+      "rel": "features",
+      "to": "products"
+    }
   ],
-  "video_schema": {"slug": "", "topic": "", "format": "", "hook": "", "title": "", "assets": [], "results": {"views_24h": null, "ctr": null, "retention": null}, "learnings": []}
+  "video_schema": {
+    "slug": "",
+    "topic": "",
+    "format": "",
+    "hook": "",
+    "title": "",
+    "assets": [],
+    "results": {
+      "views_24h": null,
+      "ctr": null,
+      "retention": null,
+      "clicks": null,
+      "orders": null,
+      "commission": null
+    },
+    "learnings": [],
+    "products": []
+  }
 }
