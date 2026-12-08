@@ -4,9 +4,9 @@
       "id": "channel",
       "type": "Channel",
       "name": null,
-      "niche": "budget useful gadgets under Rs 500 (start small)",
+      "niche": "love-story series with affiliate product placement",
       "audience": "India, value shoppers",
-      "tone": "simple, honest, voiceover only, no face"
+      "tone": "romantic, emotional, cinematic"
     },
     {
       "id": "app",
@@ -51,6 +51,32 @@
       "id": "products",
       "type": "Collection",
       "items": []
+    },
+    {
+      "id": "characters",
+      "type": "Collection",
+      "items": [
+        {
+          "name": "Hero",
+          "look": null,
+          "props": [
+            "watch"
+          ]
+        },
+        {
+          "name": "Heroine",
+          "look": null,
+          "props": []
+        }
+      ]
+    },
+    {
+      "id": "series",
+      "type": "Series",
+      "title": null,
+      "episodes": [
+        "001"
+      ]
     }
   ],
   "edges": [
@@ -92,6 +118,16 @@
     {
       "from": "videos",
       "rel": "features",
+      "to": "products"
+    },
+    {
+      "from": "series",
+      "rel": "has_characters",
+      "to": "characters"
+    },
+    {
+      "from": "characters",
+      "rel": "wear_or_gift",
       "to": "products"
     }
   ],

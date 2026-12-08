@@ -35,6 +35,15 @@ Default niche: product showcase for commission. Extra steps:
 - **Metadata**: affiliate links in description (platform label per link) + pinned comment.
 - **Track**: clicks/orders per video back into the graph.
 
+## Story mode (love-story + product placement) - default for this channel
+Each episode = mini story (hook > meet/conflict > gift/emotional moment > payoff) where every affiliate product is a story prop, never an ad break.
+- Product map per scene: character, product (watch, gift, outfit, bag, perfume), emotion it carries, platform (Amazon/Flipkart/Myntra), link.
+- Close-up "hero shot" of each prop (2-3s) with a small on-screen tag "Watch - link in description".
+- Rules: max 3-4 products per episode; story first; disclosure line in description + pinned comment.
+- Characters: live actors, or no-face (hands, silhouettes, text-message screens, AI/stock footage). Record each character's look in the graph for continuity.
+- Series format: Ep1..N Shorts (30-45s), end on a cliffhanger, link to next episode.
+Note: YT Create is a manual editor; it cannot run skills. Claude (this skill) writes script, shots, captions, metadata; you shoot and assemble in the app.
+
 ## QC gate
 Hook <=3s - captions on - audio clear - no copyrighted music - CTA present - metadata filled, disclosure present, links tested.
 

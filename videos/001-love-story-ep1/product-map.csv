@@ -1,0 +1,5 @@
+scene,character,product,platform,emotion,affiliate_link
+1-2,Hero,[WATCH],Amazon/Flipkart,confidence,
+2,Heroine,[OUTFIT],Myntra,first impression,
+3,Heroine,[BAG/ACCESSORY],Myntra,personality,
+4,Hero->Heroine,[GIFT],Amazon/Flipkart,love,
