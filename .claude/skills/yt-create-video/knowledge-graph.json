@@ -7,7 +7,8 @@
       "niche": "love-story series with affiliate product placement",
       "audience": "India, value shoppers",
       "tone": "romantic, emotional, cinematic",
-      "language": "Hindi (Devanagari)"
+      "language": "Hindi (Devanagari)",
+      "budget": "free only"
     },
     {
       "id": "app",
@@ -88,9 +89,9 @@
     {
       "id": "ai_tools",
       "type": "Tools",
-      "image": null,
-      "video": null,
-      "voice": null
+      "image": "Gemini/ImageFX, Bing, Leonardo (free)",
+      "video": "Kling/Hailuo/Luma/Pika/Flow (free credits)",
+      "voice": "Edge Hindi TTS (Madhur/Swara)"
     }
   ],
   "edges": [

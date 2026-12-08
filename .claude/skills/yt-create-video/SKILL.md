@@ -57,6 +57,17 @@ YT Create cannot generate AI video; make clips elsewhere, import into the app.
 ## Language: Hindi
 All voiceover, captions, titles, descriptions in Hindi (Devanagari); keep tags/hashtags bilingual (Hindi + English, e.g. #LoveStory #हिंदीकहानी). Keep sentences short, spoken style. Use a Hindi-capable TTS voice (one male, one female + narrator); set YT Create auto-captions to Hindi and proofread. Prompts for image/video generators stay in English.
 
+## Free-only stack (budget Rs 0)
+Free tiers change often and many restrict commercial use or add watermarks: check each tool's current terms before monetising.
+- Editing: YT Create (free). Music/SFX: YouTube Audio Library.
+- Affiliate: Amazon Associates, Flipkart Affiliate, Myntra network (all free to join).
+- Character images: free tiers of Google Gemini/ImageFX, Bing Image Creator, Leonardo.
+- Image-to-video: free daily credits on tools like Kling, Hailuo, Luma, Pika, Google Flow; expect 3-5s clips and queues, so generate 2 takes per shot. Prefer ones with no watermark.
+- Hindi voice: Microsoft Edge "Read aloud" Hindi voices (Madhur male, Swara female) or other free TTS; record via screen/audio capture.
+- Thumbnail: Canva free. Captions: YT Create auto-captions (Hindi).
+- Products: use listing photos only as allowed by program terms, or film your own.
+- Cost-saving: 1 episode/week at first; reuse character references and prompts from the graph.
+
 ## QC gate
 Hook <=3s - captions on - audio clear - no copyrighted music - CTA present - metadata filled, characters consistent, AI disclosure ticked, disclosure present, links tested.
 
