@@ -54,6 +54,9 @@ YT Create cannot generate AI video; make clips elsewhere, import into the app.
 6. **Assemble in YT Create**: clips in order, voice track, music ducked, captions, product-tag text, end card.
 7. **Disclosure**: tick YouTube's "altered or synthetic content" setting at upload (realistic AI people), plus the affiliate disclosure. Check each AI tool's license allows commercial use.
 
+## Language: Hindi
+All voiceover, captions, titles, descriptions in Hindi (Devanagari); keep tags/hashtags bilingual (Hindi + English, e.g. #LoveStory #हिंदीकहानी). Keep sentences short, spoken style. Use a Hindi-capable TTS voice (one male, one female + narrator); set YT Create auto-captions to Hindi and proofread. Prompts for image/video generators stay in English.
+
 ## QC gate
 Hook <=3s - captions on - audio clear - no copyrighted music - CTA present - metadata filled, characters consistent, AI disclosure ticked, disclosure present, links tested.
 
