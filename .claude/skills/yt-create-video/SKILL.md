@@ -40,11 +40,21 @@ Each episode = mini story (hook > meet/conflict > gift/emotional moment > payoff
 - Product map per scene: character, product (watch, gift, outfit, bag, perfume), emotion it carries, platform (Amazon/Flipkart/Myntra), link.
 - Close-up "hero shot" of each prop (2-3s) with a small on-screen tag "Watch - link in description".
 - Rules: max 3-4 products per episode; story first; disclosure line in description + pinned comment.
-- Characters: live actors, or no-face (hands, silhouettes, text-message screens, AI/stock footage). Record each character's look in the graph for continuity.
+- Characters: AI-generated faces (see AI characters pipeline). Record each character's look in the graph for continuity.
 - Series format: Ep1..N Shorts (30-45s), end on a cliffhanger, link to next episode.
 Note: YT Create is a manual editor; it cannot run skills. Claude (this skill) writes script, shots, captions, metadata; you shoot and assemble in the app.
 
+## AI characters pipeline (faces on screen)
+YT Create cannot generate AI video; make clips elsewhere, import into the app.
+1. **Character sheet** (graph `characters`): name, age, face, hair, skin, build, wardrobe, voice. Reuse the exact text in every prompt for consistency.
+2. **Reference images**: generate one front + one 3/4 portrait per character with an image generator; reuse as the reference/seed for every scene.
+3. **Scene clips**: per shot, an image-to-video generator animates the reference (3-5s clips). Prompt = character text + action + camera + lighting + "vertical 9:16". Save in `prompts.md`.
+4. **Voice**: AI text-to-speech per character (or narrator) + background music from YT Audio Library.
+5. **Products**: do NOT rely on AI to draw the watch/outfit/gift (it will not match the real item and misleads buyers). Overlay the real product photo/clip (from the listing or your own shot) in YT Create as a hero-shot insert or sticker.
+6. **Assemble in YT Create**: clips in order, voice track, music ducked, captions, product-tag text, end card.
+7. **Disclosure**: tick YouTube's "altered or synthetic content" setting at upload (realistic AI people), plus the affiliate disclosure. Check each AI tool's license allows commercial use.
+
 ## QC gate
-Hook <=3s - captions on - audio clear - no copyrighted music - CTA present - metadata filled, disclosure present, links tested.
+Hook <=3s - captions on - audio clear - no copyrighted music - CTA present - metadata filled, characters consistent, AI disclosure ticked, disclosure present, links tested.
 
 Templates: `templates/script.md`, `templates/metadata.md`.

@@ -57,16 +57,22 @@
       "type": "Collection",
       "items": [
         {
-          "name": "Hero",
-          "look": null,
+          "name": "Arjun",
+          "role": "Hero",
+          "look": "28yo Indian man, short black hair, light stubble, warm brown skin, lean build, navy shirt",
           "props": [
             "watch"
-          ]
+          ],
+          "voice": null,
+          "ref_image": null
         },
         {
-          "name": "Heroine",
-          "look": null,
-          "props": []
+          "name": "Meera",
+          "role": "Heroine",
+          "look": "26yo Indian woman, long wavy black hair, big eyes, wheatish skin, pastel kurta/dress",
+          "props": [],
+          "voice": null,
+          "ref_image": null
         }
       ]
     },
@@ -77,6 +83,13 @@
       "episodes": [
         "001"
       ]
+    },
+    {
+      "id": "ai_tools",
+      "type": "Tools",
+      "image": null,
+      "video": null,
+      "voice": null
     }
   ],
   "edges": [
@@ -129,6 +142,11 @@
       "from": "characters",
       "rel": "wear_or_gift",
       "to": "products"
+    },
+    {
+      "from": "workflow",
+      "rel": "imports_clips_from",
+      "to": "ai_tools"
     }
   ],
   "video_schema": {
