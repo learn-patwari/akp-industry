@@ -4,9 +4,9 @@
       "id": "channel",
       "type": "Channel",
       "name": null,
-      "niche": "affiliate product showcase",
-      "audience": null,
-      "tone": null
+      "niche": "budget useful gadgets under Rs 500 (start small)",
+      "audience": "India, value shoppers",
+      "tone": "simple, honest, voiceover only, no face"
     },
     {
       "id": "app",
@@ -17,7 +17,12 @@
     {
       "id": "workflow",
       "type": "Workflow",
-      "skill": "yt-create-video"
+      "skill": "yt-create-video",
+      "defaults": {
+        "format": "Short 9:16 <=45s",
+        "primary_program": "amazon",
+        "cadence": "3 Shorts/week"
+      }
     },
     {
       "id": "videos",
