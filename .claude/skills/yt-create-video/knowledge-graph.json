@@ -1,0 +1,15 @@
+{
+  "nodes": [
+    {"id": "channel", "type": "Channel", "name": null, "niche": null, "audience": null, "tone": null},
+    {"id": "app", "type": "Tool", "name": "YouTube Create", "platform": "mobile"},
+    {"id": "workflow", "type": "Workflow", "skill": "yt-create-video"},
+    {"id": "videos", "type": "Collection", "items": []}
+  ],
+  "edges": [
+    {"from": "channel", "rel": "produces", "to": "videos"},
+    {"from": "workflow", "rel": "uses", "to": "app"},
+    {"from": "workflow", "rel": "reads_defaults_from", "to": "channel"},
+    {"from": "videos", "rel": "feeds_learnings_to", "to": "workflow"}
+  ],
+  "video_schema": {"slug": "", "topic": "", "format": "", "hook": "", "title": "", "assets": [], "results": {"views_24h": null, "ctr": null, "retention": null}, "learnings": []}
+}
