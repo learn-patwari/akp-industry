@@ -62,7 +62,8 @@ Free tiers change often and many restrict commercial use or add watermarks: chec
 - Editing: YT Create (free). Music/SFX: YouTube Audio Library.
 - Affiliate: Amazon Associates, Flipkart Affiliate, Myntra network (all free to join).
 - Character images: free tiers of Google Gemini/ImageFX, Bing Image Creator, Leonardo.
-- Image-to-video: free daily credits on tools like Kling, Hailuo, Luma, Pika, Google Flow; expect 3-5s clips and queues, so generate 2 takes per shot. Prefer ones with no watermark.
+- RESEARCH (Dec 2026): most free AI video tiers watermark output and bar commercial use (Pika's status disputed). For a monetised channel use the **still-image route**: free AI portraits/scenes (check each tool's commercial terms) animated with pan/zoom in YT Create + Hindi voice + captions, OR upgrade one video tool for a month. See `research.md`.
+- Image-to-video (personal-use only on free tiers): free daily credits on tools like Kling, Hailuo, Luma, Pika, Google Flow; expect 3-5s clips and queues, so generate 2 takes per shot. Prefer ones with no watermark.
 - Hindi voice: Microsoft Edge "Read aloud" Hindi voices (Madhur male, Swara female) or other free TTS; record via screen/audio capture.
 - Thumbnail: Canva free. Captions: YT Create auto-captions (Hindi).
 - Products: use listing photos only as allowed by program terms, or film your own.
