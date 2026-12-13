@@ -68,18 +68,33 @@ cyl("Belt", (0,0,0.98), 0.17, 0.17, 0.05, HAIR, sub=0, verts=48).scale = (1, .82
 cyl("Collar", (0,0,1.40), 0.13, 0.12, 0.07, COAT, sub=1, verts=32).scale = (1, .85, 1)
 
 # --- Neck, head, face, hair
-cyl("Neck", (0,0,1.46), 0.045, 0.05, 0.12, SKIN, verts=16)
-sphere("Head", (0,0,1.6), (0.105, 0.115, 0.13), SKIN, sub=1)
-sphere("Nose", (0,-0.115,1.595), (0.014,0.02,0.02), SKIN)
+WHITE = mat("EyeWhite", (0.9,0.9,0.9), .3); DARK = mat("Dark", (0.05,0.05,0.06), .3)
+LIP = mat("Lips", (0.38,0.30,0.30)); BROW = mat("Brow", (0.12,0.12,0.14))
+cyl("Neck", (0,0,1.46), 0.042, 0.05, 0.12, SKIN, verts=16)
+sphere("Head", (0,0,1.6), (0.095,0.105,0.12), SKIN, sub=1)
+sphere("Jaw", (0,-0.03,1.53), (0.07,0.07,0.07), SKIN, sub=1)           # tapered chin
+sphere("Chin", (0,-0.065,1.50), (0.03,0.03,0.025), SKIN)
 for s in (-1,1):
-    sphere(f"Eye{s}", (s*0.04,-0.105,1.62), (0.012,0.008,0.012), HAIR)
-sphere("Lips", (0,-0.105,1.555), (0.03,0.01,0.01), mat("Lips",(0.35,0.3,0.3)))
-sphere("HairBack", (0,0.03,1.58), (0.125,0.13,0.15), HAIR, sub=1)
+    sphere(f"Cheek{s}", (s*0.05,-0.062,1.565), (0.02,0.018,0.02), SKIN)
+    sphere(f"Ear{s}", (s*0.095,0.0,1.595), (0.014,0.025,0.04), SKIN)
+    sphere(f"EyeWhite{s}", (s*0.038,-0.088,1.615), (0.019,0.012,0.012), WHITE)
+    sphere(f"Iris{s}", (s*0.038,-0.099,1.615), (0.010,0.004,0.010), DARK)
+    sphere(f"Lid{s}", (s*0.038,-0.092,1.627), (0.022,0.012,0.005), SKIN, rot=(0,math.radians(-s*8),0))
+    sphere(f"Lash{s}", (s*0.038,-0.093,1.622), (0.022,0.004,0.0025), DARK, rot=(0,math.radians(-s*8),0))
+    sphere(f"Brow{s}", (s*0.04,-0.088,1.645), (0.024,0.006,0.005), BROW, rot=(0,math.radians(-s*12),0))
+sphere("NoseBridge", (0,-0.098,1.60), (0.009,0.014,0.028), SKIN)
+sphere("NoseTip", (0,-0.112,1.578), (0.015,0.016,0.014), SKIN)
+sphere("LipUpper", (0,-0.098,1.545), (0.022,0.008,0.006), LIP)
+sphere("LipLower", (0,-0.097,1.533), (0.019,0.008,0.007), LIP)
+# hair: crown, bangs swept to one side, bob falling past the jaw
+sphere("HairCrown", (0,0.015,1.63), (0.108,0.115,0.115), HAIR, sub=1)
+sphere("HairBack", (0,0.045,1.54), (0.115,0.09,0.14), HAIR, sub=1)
+sphere("Bangs", (-0.015,-0.06,1.672), (0.085,0.04,0.03), HAIR, rot=(0,math.radians(-12),0), sub=1)
 for s in (-1,1):
-    sphere(f"HairSide{s}", (s*0.105,-0.01,1.54), (0.04,0.07,0.1), HAIR, sub=1)
+    sphere(f"HairSide{s}", (s*0.085,0.01,1.55), (0.02,0.05,0.075), HAIR, sub=1)
 
 # --- Beret (flattened, tilted) + stem
-sphere("Beret", (0.02,0,1.74), (0.17,0.16,0.045), BERET, rot=(math.radians(-8),math.radians(12),0), sub=1)
+sphere("Beret", (0.02,0.005,1.755), (0.145,0.14,0.04), BERET, rot=(math.radians(-8),math.radians(12),0), sub=1)
 cyl("BeretBand", (0.0,0,1.70), 0.108, 0.108, 0.025, BERET, verts=32)
 cyl("BeretStem", (0.03,0.0,1.79), 0.012, 0.01, 0.03, BERET, verts=12)
 
@@ -131,11 +146,14 @@ for n, loc, e in (("Key", (2.5,-3,3.5), 600), ("Fill", (-3,-2,1.5), 200), ("Rim"
     l.location = loc; sc.collection.objects.link(l)
     l.rotation_euler = (Vector((0,0,1.0)) - Vector(loc)).to_track_quat('-Z','Y').to_euler()
 w = bpy.data.worlds.new("W"); w.use_nodes = True
-w.node_tree.nodes["Background"].inputs[0].default_value = (0.82,0.82,0.84,1); sc.world = w
+w.node_tree.nodes["Background"].inputs[0].default_value = (0.55,0.55,0.57,1); sc.world = w
 
 bpy.ops.wm.save_as_mainfile(filepath=os.path.join(OUT, "stylized_woman.blend"))
 if "--render" in sys.argv:
-    sc.render.engine = 'CYCLES'; sc.cycles.device='CPU'; sc.cycles.samples=24; sc.cycles.use_denoising=False
+    sc.render.engine = 'CYCLES'; sc.cycles.device='CPU'; sc.cycles.samples=48; sc.cycles.use_denoising=False
     sc.render.resolution_x, sc.render.resolution_y = 600, 800
+    cam.location=(0,-1.2,1.62); cam.rotation_euler=(math.radians(90),0,0); cam.data.lens=85
+    sc.frame_set(1); sc.render.filepath=os.path.join(OUT,"preview_face.png"); bpy.ops.render.render(write_still=True)
+    cam.location=(0,-4.2,1.1); cam.rotation_euler=(math.radians(88),0,0); cam.data.lens=70
     for f, name in ((1,"front"),(30,"side"),(60,"back")):
         sc.frame_set(f); sc.render.filepath = os.path.join(OUT, f"preview_{name}.png"); bpy.ops.render.render(write_still=True)
